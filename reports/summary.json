@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "titles": 8807,
+    "movies": 6131,
+    "shows": 2676,
+    "first_full_year": 2015,
+    "last_date": "2021-09-25",
+    "peak_year": 2019,
+    "peak_additions": 2016,
+    "tv_share_2015": 31.7,
+    "tv_share_2021": 33.7,
+    "mature_2015": 39.0,
+    "mature_2021": 45.3,
+    "top_country": "United States",
+    "top_country_n": 3690,
+    "second_country": "India",
+    "median_movie_min": 98.0,
+    "missing_director_pct": 29.9
+  },
+  "evaluation": {
+    "Random": 0.22700000000000004,
+    "Random, same type": 0.41150000000000003,
+    "TF-IDF description": 0.42275000000000007,
+    "TF-IDF + genres + people": 0.93975
+  }
+}
